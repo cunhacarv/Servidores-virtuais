@@ -1,0 +1,5 @@
+{
+  "name": "CloudSim - Virtual Server Simulator",
+  "description": "A powerful platform for simulating and managing virtual servers. Create, configure, and access virtual instances via a remote terminal powered by Gemini AI for realistic shell interactions.",
+  "requestFramePermissions": []
+}
